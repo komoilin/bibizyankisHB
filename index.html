@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>З днем народження, Анюто 🎀</title>
+  <meta name="description" content="Ніжний вінтажний сайт-привітання з днем народження для Анюти.">
+
+  <!-- Google Fonts with verified Cyrillic support: refined serif + fountain-pen script + crisp UI labels -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bad+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&family=Marck+Script&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Continuous vintage wallpaper layers (wheephotobooth-inspired tactile stationery feel) -->
+  <div class="wallpaper-layer" aria-hidden="true"></div>
+  <div class="grain-layer" aria-hidden="true"></div>
+  <div class="stripe-veil" aria-hidden="true"></div>
+  <canvas id="petal-canvas" aria-hidden="true"></canvas>
+
+  <!-- Minimal floating top corner controls -->
+  <header class="corner-bar">
+    <a href="#top" class="brand-pill" id="brand-pill" title="На початок сторінки">
+      <svg class="brand-bow" viewBox="0 0 60 36" fill="none" aria-hidden="true">
+        <path d="M30 18C22 7 7 3 5 13C3 21 15 24 30 18Z" fill="#f2b3c4" stroke="#78172c" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M30 18C38 7 53 3 55 13C57 21 45 24 30 18Z" fill="#f2b3c4" stroke="#78172c" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M27 20C21 26 16 32 11 33C17 29 22 25 26 20" stroke="#78172c" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M33 20C39 26 44 32 49 33C43 29 38 25 34 20" stroke="#78172c" stroke-width="2.6" stroke-linecap="round"/>
+        <circle cx="30" cy="18" r="4.5" fill="#9c203b" stroke="#78172c" stroke-width="1.5"/>
+      </svg>
+      Для Анюти
+    </a>
+
+    <!-- Cute decorative cherry-heart charm instead of Menu -->
+    <button type="button" class="charm-pill" id="charm-pill" title="Тисни на вишеньки для конфетті!">
+      <svg class="charm-cherries" viewBox="0 0 36 32" fill="none" aria-hidden="true">
+        <path d="M18 4 C14 10, 12 15, 11 20" stroke="#6f483b" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M18 4 C22 10, 24 14, 25 19" stroke="#6f483b" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M18 5 C14 2, 10 3, 9 6 C12 7, 15 7, 18 5 Z" fill="#c9939e" stroke="#78172c" stroke-width="1"/>
+        <circle cx="11" cy="23" r="6.2" fill="#9c203b" stroke="#5a0e20" stroke-width="1.2"/>
+        <circle cx="9.2" cy="21" r="1.6" fill="rgba(255,220,230,0.7)"/>
+        <circle cx="25" cy="22" r="6" fill="#b32445" stroke="#5a0e20" stroke-width="1.2"/>
+        <circle cx="23.2" cy="20" r="1.5" fill="rgba(255,220,230,0.7)"/>
+      </svg>
+      <span>з любов’ю ♡</span>
+    </button>
+  </header>
+
+  <main class="page-shell" id="top">
+    <!-- ==================== 1. HERO SECTION ==================== -->
+    <section class="hero section-block" aria-label="Привітання">
+      <svg class="hero-bow-crown" viewBox="0 0 120 72" fill="none" aria-hidden="true">
+        <path d="M60 32C44 9 13 4 9 23C6 39 28 45 60 32Z" fill="url(#bowGradL)" stroke="#78172c" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M60 32C76 9 107 4 111 23C114 39 92 45 60 32Z" fill="url(#bowGradR)" stroke="#78172c" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M55 34C41 44 26 57 18 65C28 60 38 56 43 49C47 44 51 39 55 34Z" fill="#a82d49" stroke="#641225" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M65 34C79 44 94 57 102 65C92 60 82 56 77 49C73 44 69 39 65 34Z" fill="#a82d49" stroke="#641225" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M24 22C34 18 46 21 54 29" stroke="rgba(255,244,247,0.75)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M96 22C86 18 74 21 66 29" stroke="rgba(255,244,247,0.75)" stroke-width="2" stroke-linecap="round"/>
+        <ellipse cx="60" cy="31" rx="9" ry="7.5" fill="#9c203b" stroke="#641225" stroke-width="2"/>
+        <circle cx="57.5" cy="28.5" r="2.2" fill="rgba(255,230,236,0.55)"/>
+        <defs>
+          <linearGradient id="bowGradL" x1="10" y1="10" x2="60" y2="38" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#c83f5e"/>
+            <stop offset="100%" stop-color="#7c172e"/>
+          </linearGradient>
+          <linearGradient id="bowGradR" x1="110" y1="10" x2="60" y2="38" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#c83f5e"/>
+            <stop offset="100%" stop-color="#7c172e"/>
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <div class="hero-eyebrow">НЕХАЙ ЦЕЙ ДЕНЬ БУДЕ ОСОБЛИВИМ</div>
+
+      <h1 class="hero-title">
+        З днем народження,
+        <span class="hero-title-name">Анюто</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        На цих картиночках нижче ти знайдеш мої щирі побажання
+      </p>
+
+      <!-- Staggered 3×2 editorial collage (signature wheephotobooth rhythm) -->
+      <div class="hero-collage" aria-label="Вінтажна кокет-галерея з побажаннями">
+        <button type="button" class="hero-tile t1" data-wish-label="Ніжність" data-wish="Нехай тебе завжди огортає тепло, турбота й справжня ніжність, яку ти так щедро даруєш іншим.">
+          <span class="tile-tape" aria-hidden="true"></span>
+          <img src="assets/hero-locket.jpg" alt="Вінтажний золотий кулон-сердечко з вишневим бантиком">
+          <span class="hero-tile-caption">ніжність</span>
+        </button>
+        <button type="button" class="hero-tile t2" data-wish-label="Грація й шарм" data-wish="Залишайся такою ж яскравою, стильною та неповторною. Твоя енергія підкорює з першого погляду!">
+          <span class="tile-tape" aria-hidden="true"></span>
+          <img src="assets/hero-swan.jpg" alt="Граційний білий лебідь у вишневій стрічці з перлами та вишнями">
+          <span class="hero-tile-caption">грація й шарм</span>
+        </button>
+        <button type="button" class="hero-tile t3" data-wish-label="Свято" data-wish="Хай кожен новий день дарує привід щиро усміхнутися, відчути легкість і закохатися в цей момент.">
+          <span class="tile-tape" aria-hidden="true"></span>
+          <img src="assets/chibi-bunny.jpg" alt="Милий зайчик у святковому ковпачку з кулькою-сердечком">
+          <span class="hero-tile-caption">свято!</span>
+        </button>
+        <button type="button" class="hero-tile t4" data-wish-label="Солодощі" data-wish="Бажаю, щоб життя було солодким, затишним і наповненим маленькими приємностями без жодної метушні.">
+          <span class="tile-tape" aria-hidden="true"></span>
+          <img src="assets/chibi-kitten.jpg" alt="Пухнасте кошеня у мереживному ковпачку поруч з капкейком">
+          <span class="hero-tile-caption">солодощі</span>
+        </button>
+        <button type="button" class="hero-tile t5" data-wish-label="Теплі обійми" data-wish="Нехай поруч завжди будуть люди, у чиїх обіймах можна розслабитися й бути просто собою.">
+          <span class="tile-tape" aria-hidden="true"></span>
+          <img src="assets/chibi-bear.jpg" alt="Милий ведмедик у ковпачку з букетиком рожевих троянд">
+          <span class="hero-tile-caption">теплі обійми</span>
+        </button>
+        <button type="button" class="hero-tile t6" data-wish-label="Радість" data-wish="Попереду стільки кайфових історій, подорожей, гучного сміху та моментів, від яких серце співає!">
+          <span class="tile-tape" aria-hidden="true"></span>
+          <img src="assets/chibi-puppy.jpg" alt="Щасливе цуценя у рожевому ковпачку з бантиком">
+          <span class="hero-tile-caption">радість</span>
+        </button>
+      </div>
+
+      <!-- Revealed wish note when clicking any hero picture -->
+      <div class="hero-wish-note" id="hero-wish-note" aria-live="polite">
+        <span class="hero-wish-tag" id="hero-wish-tag">тицяй на картиночки</span>
+        <p class="hero-wish-body" id="hero-wish-body">Кожна картиночка вище ховає маленьке тепле побажання для тебе ♡</p>
+      </div>
+
+      <button type="button" class="btn-cherry" id="start-btn">
+        Розпочати свято <span aria-hidden="true">✦</span>
+      </button>
+      <p class="hero-hint">натисни, щоб увімкнути музику й зануритись у твою листівку ♫</p>
+    </section>
+
+    <!-- Lace Divider -->
+    <div class="lace-divider reveal" aria-hidden="true">
+      <span class="line"></span>
+      <svg viewBox="0 0 60 36" fill="none">
+        <path d="M30 18C22 7 7 3 5 13C3 21 15 24 30 18Z" fill="#f7d6e0" stroke="#c96e86" stroke-width="1.8"/>
+        <path d="M30 18C38 7 53 3 55 13C57 21 45 24 30 18Z" fill="#f7d6e0" stroke="#c96e86" stroke-width="1.8"/>
+        <circle cx="30" cy="18" r="4" fill="#9c203b"/>
+      </svg>
+      <span class="line"></span>
+    </div>
+
+    <!-- ==================== 2. LOVE LETTER + THE WEEKND CARD ==================== -->
+    <section class="section-block reveal" id="letter" aria-labelledby="letter-title">
+      <article class="zine-card">
+        <div class="card-header">
+          <span class="card-icon" aria-hidden="true">💌</span>
+          <div>
+            <div class="card-eyebrow">розділ перший · від усього серця</div>
+            <h2 class="card-title" id="letter-title">
+              Трішки ніжності <span class="card-script-accent">для тебе</span>
+            </h2>
+          </div>
+        </div>
+
+        <div class="letter-layout">
+          <div class="letter-body">
+            <p class="letter-lead">
+              <span class="letter-salutation">Моя люба!</span>
+              Вітаю з твоїм днем! Хочеться, щоб ти завжди всміхалася та продовжувала освітлювати планету своїми яскравими промінчиками.
+            </p>
+            <p>
+              Ти справді вмієш робити світ навколо м’якшим, яскравішим і набагато смішнішим просто своєю присутністю. Поруч із тобою навіть звичайна розмова перетворюється на теплий спогад.
+            </p>
+            <p>
+              У тебе попереду ще стільки всього, і я вдячна, що можу бути поряд із тобою та проходити цей шлях разом!
+            </p>
+            <div class="letter-signature">
+              Твоя людина завжди поруч
+              <span>з безкінечною любов’ю та обіймами ♡</span>
+            </div>
+          </div>
+
+          <aside class="vinyl-card weeknd-card" aria-label="Особливе привітання від хайпуліка">
+            <div class="vinyl-art-wrap weeknd-frame" id="vinyl-art-toggle" title="Натисни, щоб увімкнути або поставити музику на паузу">
+              <span class="weeknd-tape" aria-hidden="true"></span>
+              <img src="assets/weeknd.jpg" alt="The Weeknd з букетом рожевих троянд">
+
+              <!-- Cute coquette rose bouquet tucked onto the corner of The Weeknd's photo -->
+              <svg class="weeknd-bouquet" viewBox="0 0 110 120" fill="none" aria-hidden="true">
+                <!-- Wrapping paper cone -->
+                <path d="M22 48 L56 112 L92 48 Q57 60 22 48 Z" fill="#f7e7d4" stroke="#a66f7d" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M30 46 L56 108 L82 46 Q56 54 30 46 Z" fill="#fffaf3" stroke="#cb9aa7" stroke-width="1.4" stroke-linejoin="round"/>
+                <!-- Soft green leaves -->
+                <path d="M34 44 C18 38, 16 26, 26 24 C32 23, 38 33, 36 44 Z" fill="#9fb89b" stroke="#5f765c" stroke-width="1.3"/>
+                <path d="M76 44 C92 38, 94 26, 84 24 C78 23, 72 33, 74 44 Z" fill="#9fb89b" stroke="#5f765c" stroke-width="1.3"/>
+                <path d="M55 40 C50 22, 60 14, 65 26 C68 33, 61 38, 55 40 Z" fill="#aac3a5" stroke="#5f765c" stroke-width="1.2"/>
+                <!-- Cluster of romantic blush & cherry rosebuds -->
+                <g>
+                  <circle cx="38" cy="40" r="11" fill="#f4b6c6" stroke="#8f344c" stroke-width="1.4"/>
+                  <path d="M33 40 Q38 33 43 40 Q38 46 34 41" stroke="#b34966" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                  <circle cx="72" cy="40" r="11" fill="#e99ab0" stroke="#8f344c" stroke-width="1.4"/>
+                  <path d="M67 40 Q72 33 77 40 Q72 46 68 41" stroke="#a63c59" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                  <circle cx="55" cy="30" r="12" fill="#fce0e8" stroke="#9e3d56" stroke-width="1.4"/>
+                  <path d="M49 30 Q55 22 61 30 Q55 37 50 31" stroke="#c9607b" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                  <circle cx="55" cy="46" r="11.5" fill="#c94666" stroke="#6d172c" stroke-width="1.4"/>
+                  <path d="M49 46 Q55 39 61 46 Q55 52 50 47" stroke="#f7ccd8" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+                  <circle cx="44" cy="24" r="6" fill="#ffd9e3" stroke="#a54862" stroke-width="1.1"/>
+                  <circle cx="67" cy="24" r="6" fill="#f7b7c8" stroke="#a54862" stroke-width="1.1"/>
+                </g>
+                <!-- Tiny baby's breath dots -->
+                <g fill="#fffdf9" stroke="#caa1aa" stroke-width="0.8">
+                  <circle cx="28" cy="33" r="3"/><circle cx="82" cy="34" r="3"/>
+                  <circle cx="55" cy="14" r="2.6"/><circle cx="32" cy="49" r="2.6"/>
+                  <circle cx="79" cy="49" r="2.6"/>
+                </g>
+                <!-- Cherry-burgundy satin bow tied on the wrap -->
+                <g transform="translate(56,74)">
+                  <path d="M0 0 C-14 -11 -24 -2 -18 6 C-13 12 -4 6 0 0 Z" fill="#a82644" stroke="#5b0d1f" stroke-width="1.3"/>
+                  <path d="M0 0 C14 -11 24 -2 18 6 C13 12 4 6 0 0 Z" fill="#a82644" stroke="#5b0d1f" stroke-width="1.3"/>
+                  <path d="M-2 3 Q-10 18 -14 27" stroke="#78172c" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M2 3 Q10 18 14 27" stroke="#78172c" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="0" cy="0" r="4.5" fill="#c9385a" stroke="#5b0d1f" stroke-width="1.2"/>
+                </g>
+              </svg>
+            </div>
+            <p class="vinyl-track-name" id="vinyl-track-title">особливе привітання від хайпуліка</p>
+            <button type="button" class="vinyl-status-pill" id="vinyl-play-btn">
+              <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span id="vinyl-play-label">Увімкнути</span>
+            </button>
+          </aside>
+        </div>
+      </article>
+    </section>
+
+    <!-- ==================== 3. VINTAGE WISH POSTCARDS (merged wishes, NO em-dashes!) ==================== -->
+    <section class="section-block reveal" id="wishes" aria-labelledby="wishes-title">
+      <article class="zine-card">
+        <div class="card-header card-header-centered">
+          <div class="card-eyebrow">розділ другий · теплі слова</div>
+          <h2 class="card-title" id="wishes-title">
+            Листівочки <span class="card-script-accent">для твого настрою</span>
+          </h2>
+          <p style="margin: 4px 0 0; font-style: italic; color: var(--ink-muted); max-width: 520px;">
+            Чотири маленькі нагадування, які хочеться залишити тобі на весь новий рік 💌
+          </p>
+        </div>
+
+        <div class="postcard-grid">
+          <article class="wish-postcard">
+            <span class="postcard-stamp">01</span>
+            <h3>Магія в кожній дрібниці</h3>
+            <p>Щоб смачна вечеря, красивий захід сонця і несподівані компліменти траплялися прямо за графіком кожного дня.</p>
+            <span class="postcard-flourish" aria-hidden="true">♡</span>
+          </article>
+
+          <article class="wish-postcard">
+            <span class="postcard-stamp">02</span>
+            <h3>Мрії без обмежень</h3>
+            <p>Не бійся бажати гучно й красиво. Усе, про що ти мрієш під нічну музику, уже потихеньку готується до зустрічі з тобою.</p>
+            <span class="postcard-flourish" aria-hidden="true">✦</span>
+          </article>
+
+          <article class="wish-postcard">
+            <span class="postcard-stamp">03</span>
+            <h3>Легкість, свобода і кайф</h3>
+            <p>Менше стресу, більше танців на кухні, нових подорожей, теплих фоток і вечорів, про які хочеться розповідати з усмішкою.</p>
+            <span class="postcard-flourish" aria-hidden="true">🎀</span>
+          </article>
+
+          <article class="wish-postcard">
+            <span class="postcard-stamp">04</span>
+            <h3>Знати, що тебе дуже люблять</h3>
+            <p>Навіть у найзвичайніший день пам’ятай, що ти неймовірна, цінна й дуже дорога серцю. І далі на тебе чекає доказ&nbsp;↓</p>
+            <span class="postcard-flourish" aria-hidden="true">🍒</span>
+          </article>
+        </div>
+      </article>
+    </section>
+
+    <!-- Lace Divider -->
+    <div class="lace-divider reveal" aria-hidden="true">
+      <span class="line"></span>
+      <svg viewBox="0 0 60 36" fill="none">
+        <path d="M30 18C22 7 7 3 5 13C3 21 15 24 30 18Z" fill="#f7d6e0" stroke="#c96e86" stroke-width="1.8"/>
+        <path d="M30 18C38 7 53 3 55 13C57 21 45 24 30 18Z" fill="#f7d6e0" stroke="#c96e86" stroke-width="1.8"/>
+        <circle cx="30" cy="18" r="4" fill="#9c203b"/>
+      </svg>
+      <span class="line"></span>
+    </div>
+
+    <!-- ==================== 4. SECRET GIFT ENVELOPE & COUPON ==================== -->
+    <section class="section-block reveal" id="gift" aria-labelledby="gift-title">
+      <article class="zine-card">
+        <div class="card-header card-header-centered">
+          <div class="card-eyebrow">розділ третій · особистий сюрприз</div>
+          <h2 class="card-title" id="gift-title">
+            Твій секретний <span class="card-script-accent">подарунок</span>
+          </h2>
+          <p id="gift-intro" style="margin: 4px 0 0; font-style: italic; color: var(--ink-muted); max-width: 500px;">
+            Відкривай давай, не стісняйся!
+          </p>
+        </div>
+
+        <div class="gift-stage">
+          <!-- Interactive Wax-Sealed Envelope -->
+          <div class="envelope-wrapper" id="gift-envelope" role="button" tabindex="0" aria-label="Відкрити конверт із подарунком">
+            <div class="envelope-back"></div>
+            <div class="envelope-peek-card">
+              <span class="peek-title">вінтажний купон</span>
+              <span class="peek-script">тільки для Анюти ♡</span>
+            </div>
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+            <div class="wax-seal" aria-hidden="true">♥</div>
+            <div class="envelope-address">Для Анюти</div>
+          </div>
+          <p class="envelope-caption" id="envelope-caption">тисни на сердечко, щоб зламати печатку ✦</p>
+
+          <!-- Vintage Perforated Red-and-White Coupon -->
+          <div class="coupon-reveal" id="coupon-reveal">
+            <div class="vintage-coupon" id="vintage-coupon">
+              <div class="coupon-main">
+                <div class="coupon-top-row">
+                  <span class="coupon-badge">особистий купон</span>
+                  <span>№ 001 · forever</span>
+                </div>
+                <h3 class="coupon-headline">«На моє безкінечне кохання»</h3>
+                <p class="coupon-sub">
+                  Власниця цього купону (ти🤭) отримує повний безліміт на ніжність, підтримку, обійми, щирий сміх і найтепліші моменти разом.
+                </p>
+                <div class="coupon-terms">
+                  <span>✦ безстроковий</span>
+                  <span>✦ 100% справжній</span>
+                  <span>✦ діє 24/7</span>
+                  <span>✦ без обміну</span>
+                </div>
+              </div>
+
+              <div class="coupon-stub" aria-label="Корінець купона зі штрих-кодом">
+                <div>
+                  <div class="stub-kicker">номінал</div>
+                  <div class="stub-value">∞</div>
+                  <div class="stub-kicker">кохання</div>
+                </div>
+                <div class="stub-barcode-wrap">
+                  <!-- Crisp realistic SVG barcode -->
+                  <svg class="stub-barcode" viewBox="0 0 132 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Штрих-код купона">
+                    <rect x="2" y="0" width="3" height="46" fill="currentColor"/>
+                    <rect x="7" y="0" width="1.5" height="46" fill="currentColor"/>
+                    <rect x="11" y="0" width="4" height="46" fill="currentColor"/>
+                    <rect x="18" y="0" width="2" height="46" fill="currentColor"/>
+                    <rect x="22" y="0" width="1.5" height="46" fill="currentColor"/>
+                    <rect x="26" y="0" width="4.5" height="46" fill="currentColor"/>
+                    <rect x="33" y="0" width="2" height="46" fill="currentColor"/>
+                    <rect x="38" y="0" width="3" height="46" fill="currentColor"/>
+                    <rect x="44" y="0" width="1.5" height="46" fill="currentColor"/>
+                    <rect x="48" y="0" width="5" height="46" fill="currentColor"/>
+                    <rect x="56" y="0" width="2" height="46" fill="currentColor"/>
+                    <rect x="61" y="0" width="3.5" height="46" fill="currentColor"/>
+                    <rect x="67" y="0" width="1.5" height="46" fill="currentColor"/>
+                    <rect x="71" y="0" width="2.5" height="46" fill="currentColor"/>
+                    <rect x="76" y="0" width="4" height="46" fill="currentColor"/>
+                    <rect x="83" y="0" width="1.5" height="46" fill="currentColor"/>
+                    <rect x="87" y="0" width="3" height="46" fill="currentColor"/>
+                    <rect x="93" y="0" width="2" height="46" fill="currentColor"/>
+                    <rect x="98" y="0" width="4.5" height="46" fill="currentColor"/>
+                    <rect x="105" y="0" width="2" height="46" fill="currentColor"/>
+                    <rect x="110" y="0" width="3.5" height="46" fill="currentColor"/>
+                    <rect x="116" y="0" width="1.5" height="46" fill="currentColor"/>
+                    <rect x="120" y="0" width="3" height="46" fill="currentColor"/>
+                    <rect x="126" y="0" width="2.5" height="46" fill="currentColor"/>
+                  </svg>
+                  <div class="stub-code-text">ANYUTA-LOVE-∞</div>
+                </div>
+              </div>
+
+              <!-- Slammed vintage stamp when activated -->
+              <div class="coupon-stamp" id="coupon-stamp" aria-hidden="true">
+                <strong>АКТИВОВАНО ♥</strong>
+                <span id="stamp-date">назавжди</span>
+              </div>
+            </div>
+
+            <div class="coupon-actions">
+              <button type="button" class="btn-cherry" id="activate-coupon-btn">
+                Активувати купон ♥
+              </button>
+              <p class="coupon-activated-note" id="coupon-activated-note">
+                Офіційно активовано! Термін дії назавжди, без пауз і вихідних 🎀
+              </p>
+              <button type="button" class="tiny-link-btn" id="reset-gift-btn">
+                сховати назад у конверт
+              </button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ==================== 5. INTERACTIVE CAKE & CANDLES ==================== -->
+    <section class="section-block reveal" id="cake" aria-labelledby="cake-title">
+      <article class="zine-card cake-card" id="cake-card">
+        <div class="card-header card-header-centered">
+          <div class="card-eyebrow">фінальний акорд · магія</div>
+          <h2 class="card-title" id="cake-title">
+            Загадай <span class="card-script-accent">найзаповітніше бажання</span>
+          </h2>
+        </div>
+
+        <p class="cake-instruction">
+          Закрий очі на секунду, подумай про те, чого найбільше хочеться, а потім задуй свічки (клікни по кожній, натисни кнопку або спробуй дмухнути в мікрофон 🌬️).
+        </p>
+
+        <div style="text-align: center;">
+          <span class="candle-counter" id="candle-counter">🕯️ 5 з 5 свічок горить</span>
+        </div>
+
+        <div class="cake-stage" id="cake-stage">
+          <div class="cake-halo" aria-hidden="true"></div>
+
+          <div class="cake-image-wrap">
+            <!-- 5 Interactive Blowable Candles placed accurately on the Lambeth cake top -->
+            <div class="candles-layer" id="candles-layer" role="group" aria-label="Свічки на торті">
+              <button type="button" class="candle" aria-label="Задути свічку 1">
+                <span class="smoke-puff p1" aria-hidden="true"></span>
+                <span class="smoke-puff p2" aria-hidden="true"></span>
+                <span class="candle-flame" aria-hidden="true"></span>
+                <span class="candle-wick" aria-hidden="true"></span>
+                <span class="candle-stick" aria-hidden="true"></span>
+                <span class="candle-base" aria-hidden="true"></span>
+              </button>
+              <button type="button" class="candle" aria-label="Задути свічку 2">
+                <span class="smoke-puff p1" aria-hidden="true"></span>
+                <span class="smoke-puff p2" aria-hidden="true"></span>
+                <span class="candle-flame" aria-hidden="true"></span>
+                <span class="candle-wick" aria-hidden="true"></span>
+                <span class="candle-stick" aria-hidden="true"></span>
+                <span class="candle-base" aria-hidden="true"></span>
+              </button>
+              <button type="button" class="candle" aria-label="Задути свічку 3">
+                <span class="smoke-puff p1" aria-hidden="true"></span>
+                <span class="smoke-puff p2" aria-hidden="true"></span>
+                <span class="candle-flame" aria-hidden="true"></span>
+                <span class="candle-wick" aria-hidden="true"></span>
+                <span class="candle-stick" aria-hidden="true"></span>
+                <span class="candle-base" aria-hidden="true"></span>
+              </button>
+              <button type="button" class="candle" aria-label="Задути свічку 4">
+                <span class="smoke-puff p1" aria-hidden="true"></span>
+                <span class="smoke-puff p2" aria-hidden="true"></span>
+                <span class="candle-flame" aria-hidden="true"></span>
+                <span class="candle-wick" aria-hidden="true"></span>
+                <span class="candle-stick" aria-hidden="true"></span>
+                <span class="candle-base" aria-hidden="true"></span>
+              </button>
+              <button type="button" class="candle" aria-label="Задути свічку 5">
+                <span class="smoke-puff p1" aria-hidden="true"></span>
+                <span class="smoke-puff p2" aria-hidden="true"></span>
+                <span class="candle-flame" aria-hidden="true"></span>
+                <span class="candle-wick" aria-hidden="true"></span>
+                <span class="candle-stick" aria-hidden="true"></span>
+                <span class="candle-base" aria-hidden="true"></span>
+              </button>
+            </div>
+
+            <!-- Handcrafted Watercolor-style SVG Lambeth Vintage Birthday Cake -->
+            <svg class="cake-svg" viewBox="0 0 420 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Вінтажний кремово-рожевий торт з бантиками та вишнями">
+              <defs>
+                <radialGradient id="creamPlate" cx="50%" cy="40%" r="55%">
+                  <stop offset="0%" stop-color="#fffdf9"/>
+                  <stop offset="72%" stop-color="#f7ece2"/>
+                  <stop offset="100%" stop-color="#e5ccd0"/>
+                </radialGradient>
+                <linearGradient id="standStem" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#dfcac6"/>
+                  <stop offset="45%" stop-color="#fffaf5"/>
+                  <stop offset="100%" stop-color="#d5bac0"/>
+                </linearGradient>
+                <linearGradient id="cakeBody" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#f3cbd5"/>
+                  <stop offset="28%" stop-color="#fce5eb"/>
+                  <stop offset="56%" stop-color="#fff5f7"/>
+                  <stop offset="84%" stop-color="#f6ced8"/>
+                  <stop offset="100%" stop-color="#e3adbc"/>
+                </linearGradient>
+                <radialGradient id="cakeTop" cx="48%" cy="42%" r="58%">
+                  <stop offset="0%" stop-color="#fffdfb"/>
+                  <stop offset="68%" stop-color="#fff1f4"/>
+                  <stop offset="100%" stop-color="#f4cdd7"/>
+                </radialGradient>
+                <radialGradient id="cherryRed" cx="35%" cy="30%" r="65%">
+                  <stop offset="0%" stop-color="#d83558"/>
+                  <stop offset="55%" stop-color="#961632"/>
+                  <stop offset="100%" stop-color="#580a1b"/>
+                </radialGradient>
+                <linearGradient id="ribbonGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#b82f4e"/>
+                  <stop offset="100%" stop-color="#701327"/>
+                </linearGradient>
+                <filter id="cakeSoftShadow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#521424" flood-opacity="0.16"/>
+                </filter>
+              </defs>
+
+              <!-- Soft contact shadow -->
+              <ellipse cx="210" cy="356" rx="136" ry="14" fill="rgba(96,30,48,0.14)"/>
+
+              <!-- Porcelain Pedestal Stand -->
+              <g filter="url(#cakeSoftShadow)">
+                <path d="M138 350 C142 332, 174 326, 186 300 L234 300 C246 326, 278 332, 282 350 C282 358, 138 358, 138 350 Z" fill="url(#standStem)" stroke="#a87b86" stroke-width="1.8"/>
+                <ellipse cx="210" cy="272" rx="166" ry="38" fill="url(#creamPlate)" stroke="#a87b86" stroke-width="1.8"/>
+                <!-- Scalloped porcelain plate rim -->
+                <path d="M48 276 Q66 296 86 286 Q106 302 128 292 Q150 307 174 297 Q196 310 210 299 Q224 310 246 297 Q270 307 292 292 Q314 302 334 286 Q354 296 372 276" fill="none" stroke="#c7a0ab" stroke-width="2" stroke-linecap="round"/>
+              </g>
+
+              <!-- Cake Body -->
+              <path d="M74 146 L74 252 C74 281, 346 281, 346 252 L346 146 Z" fill="url(#cakeBody)" stroke="#9b5668" stroke-width="2"/>
+
+              <!-- Delicate lace frill buttercream base pearls -->
+              <g fill="#fff8f9" stroke="#cf93a3" stroke-width="1.2">
+                <circle cx="84" cy="260" r="8"/><circle cx="102" cy="267" r="8.5"/><circle cx="122" cy="272" r="9"/>
+                <circle cx="143" cy="276" r="9"/><circle cx="165" cy="279" r="9.5"/><circle cx="187" cy="281" r="9.5"/>
+                <circle cx="210" cy="282" r="9.5"/><circle cx="233" cy="281" r="9.5"/><circle cx="255" cy="279" r="9.5"/>
+                <circle cx="277" cy="276" r="9"/><circle cx="298" cy="272" r="9"/><circle cx="318" cy="267" r="8.5"/>
+                <circle cx="336" cy="260" r="8"/>
+              </g>
+
+              <!-- Lambeth draped buttercream swags -->
+              <path d="M76 184 Q112 224 146 196 Q178 232 210 202 Q242 232 274 196 Q308 224 344 184" fill="none" stroke="#fff9fa" stroke-width="8" stroke-linecap="round"/>
+              <path d="M76 184 Q112 224 146 196 Q178 232 210 202 Q242 232 274 196 Q308 224 344 184" fill="none" stroke="#cb8ea0" stroke-width="1.4" stroke-linecap="round"/>
+              <path d="M84 218 Q116 254 148 228 Q179 260 210 232 Q241 260 272 228 Q304 254 336 218" fill="none" stroke="#fff9fa" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="1 1"/>
+              <path d="M84 218 Q116 254 148 228 Q179 260 210 232 Q241 260 272 228 Q304 254 336 218" fill="none" stroke="#d59dab" stroke-width="1.4" stroke-linecap="round"/>
+
+              <!-- Tiny pearl dots along swags -->
+              <g fill="#fffdf8" stroke="#c999a4" stroke-width="0.9">
+                <circle cx="111" cy="212" r="3.2"/><circle cx="178" cy="219" r="3.2"/>
+                <circle cx="242" cy="219" r="3.2"/><circle cx="309" cy="212" r="3.2"/>
+                <circle cx="115" cy="242" r="2.7"/><circle cx="179" cy="248" r="2.7"/>
+                <circle cx="241" cy="248" r="2.7"/><circle cx="305" cy="242" r="2.7"/>
+              </g>
+
+              <!-- 3 Draped Cherry-Burgundy Satin Bows on Cake Side -->
+              <g transform="translate(146,198)">
+                <path d="M0 0 C-12 -10 -22 -4 -17 4 C-13 10 -4 6 0 0 Z" fill="url(#ribbonGrad)" stroke="#530b1c" stroke-width="1.1"/>
+                <path d="M0 0 C12 -10 22 -4 17 4 C13 10 4 6 0 0 Z" fill="url(#ribbonGrad)" stroke="#530b1c" stroke-width="1.1"/>
+                <path d="M-2 2 Q-10 18 -14 26" stroke="#78172c" stroke-width="3" stroke-linecap="round"/>
+                <path d="M2 2 Q10 18 14 26" stroke="#78172c" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="0" cy="0" r="4" fill="#9c203b" stroke="#530b1c" stroke-width="1"/>
+              </g>
+              <g transform="translate(210,204) scale(1.18)">
+                <path d="M0 0 C-12 -10 -22 -4 -17 4 C-13 10 -4 6 0 0 Z" fill="url(#ribbonGrad)" stroke="#530b1c" stroke-width="1.1"/>
+                <path d="M0 0 C12 -10 22 -4 17 4 C13 10 4 6 0 0 Z" fill="url(#ribbonGrad)" stroke="#530b1c" stroke-width="1.1"/>
+                <path d="M-2 2 Q-9 19 -13 28" stroke="#78172c" stroke-width="3" stroke-linecap="round"/>
+                <path d="M2 2 Q9 19 13 28" stroke="#78172c" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="0" cy="0" r="4" fill="#9c203b" stroke="#530b1c" stroke-width="1"/>
+              </g>
+              <g transform="translate(274,198)">
+                <path d="M0 0 C-12 -10 -22 -4 -17 4 C-13 10 -4 6 0 0 Z" fill="url(#ribbonGrad)" stroke="#530b1c" stroke-width="1.1"/>
+                <path d="M0 0 C12 -10 22 -4 17 4 C13 10 4 6 0 0 Z" fill="url(#ribbonGrad)" stroke="#530b1c" stroke-width="1.1"/>
+                <path d="M-2 2 Q-10 18 -14 26" stroke="#78172c" stroke-width="3" stroke-linecap="round"/>
+                <path d="M2 2 Q10 18 14 26" stroke="#78172c" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="0" cy="0" r="4" fill="#9c203b" stroke="#530b1c" stroke-width="1"/>
+              </g>
+
+              <!-- Top Frosted Surface (flat clear center where candles sit!) -->
+              <ellipse cx="210" cy="146" rx="136" ry="38" fill="url(#cakeTop)" stroke="#9b5668" stroke-width="2"/>
+
+              <!-- Delicate Top Shell Border -->
+              <g fill="#fff8fa" stroke="#ce90a1" stroke-width="1.1">
+                <circle cx="84" cy="150" r="7.5"/><circle cx="96" cy="160" r="7.5"/><circle cx="114" cy="168" r="8"/>
+                <circle cx="136" cy="174" r="8"/><circle cx="160" cy="179" r="8.2"/><circle cx="185" cy="181" r="8.2"/>
+                <circle cx="210" cy="182" r="8.5"/><circle cx="235" cy="181" r="8.2"/><circle cx="260" cy="179" r="8.2"/>
+                <circle cx="284" cy="174" r="8"/><circle cx="306" cy="168" r="8"/><circle cx="324" cy="160" r="7.5"/>
+                <circle cx="336" cy="150" r="7.5"/>
+                <circle cx="88" cy="136" r="7"/><circle cx="104" cy="126" r="7"/><circle cx="126" cy="119" r="7"/>
+                <circle cx="152" cy="114" r="7"/><circle cx="181" cy="111" r="7"/><circle cx="210" cy="110" r="7"/>
+                <circle cx="239" cy="111" r="7"/><circle cx="268" cy="114" r="7"/><circle cx="294" cy="119" r="7"/>
+                <circle cx="316" cy="126" r="7"/><circle cx="332" cy="136" r="7"/>
+              </g>
+
+              <!-- Glossy Maraschino Cherries around Outer Rim -->
+              <g>
+                <path d="M108 132 Q103 114 96 108" stroke="#6f483b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+                <circle cx="108" cy="134" r="9.5" fill="url(#cherryRed)" stroke="#530b1c" stroke-width="1"/>
+                <circle cx="105" cy="131" r="2.6" fill="rgba(255,220,230,0.65)"/>
+                <path d="M312 132 Q317 114 324 108" stroke="#6f483b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+                <circle cx="312" cy="134" r="9.5" fill="url(#cherryRed)" stroke="#530b1c" stroke-width="1"/>
+                <circle cx="309" cy="131" r="2.6" fill="rgba(255,220,230,0.65)"/>
+                <path d="M138 164 Q134 148 128 144" stroke="#6f483b" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                <circle cx="138" cy="167" r="9" fill="url(#cherryRed)" stroke="#530b1c" stroke-width="1"/>
+                <circle cx="135" cy="164" r="2.5" fill="rgba(255,220,230,0.7)"/>
+                <path d="M282 164 Q286 148 292 144" stroke="#6f483b" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                <circle cx="282" cy="167" r="9" fill="url(#cherryRed)" stroke="#530b1c" stroke-width="1"/>
+                <circle cx="279" cy="164" r="2.5" fill="rgba(255,220,230,0.7)"/>
+                <path d="M210 171 Q212 156 218 152" stroke="#6f483b" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                <circle cx="210" cy="174" r="9.5" fill="url(#cherryRed)" stroke="#530b1c" stroke-width="1"/>
+                <circle cx="207" cy="171" r="2.6" fill="rgba(255,220,230,0.7)"/>
+              </g>
+
+              <!-- Delicate sugar sparkle stars -->
+              <g fill="#d6b274">
+                <path d="M62 110 L64.5 117 L71.5 119.5 L64.5 122 L62 129 L59.5 122 L52.5 119.5 L59.5 117 Z"/>
+                <path d="M358 104 L360 110 L366 112 L360 114 L358 120 L356 114 L350 112 L356 110 Z"/>
+                <path d="M342 182 L343.6 186.5 L348 188 L343.6 189.5 L342 194 L340.4 189.5 L336 188 L340.4 186.5 Z"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <div class="cake-controls">
+          <button type="button" class="btn-cherry" id="blow-all-btn">
+            Задути всі свічки 🌬️
+          </button>
+          <button type="button" class="btn-cream" id="mic-blow-btn">
+            Дмухнути в мікрофон
+          </button>
+        </div>
+        <p class="mic-status" id="mic-status" aria-live="polite"></p>
+
+        <!-- Final Greeting Reveal (EXACT required text!) -->
+        <div class="final-wish-banner" id="final-wish-banner" role="status" aria-live="polite">
+          <div class="final-wish-spark" aria-hidden="true">✦ ♡ ✦</div>
+          <p class="final-wish-text">
+            «Бажання відправлено прямо у Всесвіт! Піся, ти найкраща🙈 Бажаю, щоб все життя було яскраве та сповнене кайфових моментів! Люблю❤️»
+          </p>
+          <div class="final-wish-actions">
+            <button type="button" class="btn-cream" id="relight-btn">
+              Запалити свічки ще раз 🕯️
+            </button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <div class="colophon">
+      Зроблено від усього серденька
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-script">З днем народження, Анюто ♡</p>
+  </footer>
+
+  <!-- Subtle Autoplay Whisper Prompt -->
+  <div class="autoplay-hint" id="autoplay-hint">торкнись екрану для музики ♫</div>
+
+  <!-- Floating Mini Vinyl Play/Pause Button (bottom-right) -->
+  <button type="button" class="music-floating" id="music-floating-btn" aria-label="Увімкнути або вимкнути фонову музику" title="Фонова музика">
+    <span class="music-disc" aria-hidden="true"></span>
+    <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="music-label" id="music-floating-label">Музика</span>
+  </button>
+
+  <!-- Hidden / Barely Noticeable Secret Music Settings Button (bottom-left) -->
+  <button type="button" class="secret-audio-trigger" id="secret-audio-btn" aria-label="Налаштування власної музики" title="Секретний плеєр">
+    ♪
+  </button>
+
+  <!-- Secret Music Configuration Modal -->
+  <div class="modal-backdrop" id="music-modal" role="dialog" aria-modal="true" aria-labelledby="music-modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="music-modal-close" aria-label="Закрити">✕</button>
+      <h3 class="modal-title" id="music-modal-title">Секретний плеєр</h3>
+      <p class="modal-subtitle">
+        Встав лінк (<code>.mp3/.wav</code> або YouTube) чи завантаж аудіофайл і вкажи точний таймкод старту.
+      </p>
+
+      <div class="field-group">
+        <label class="field-label" for="track-title-input">Назва треку (необов’язково)</label>
+        <input class="field-input" type="text" id="track-title-input" placeholder="Наприклад: The Weeknd — Die For You">
+      </div>
+
+      <div class="field-group">
+        <label class="field-label" for="track-url-input">Посилання на трек або YouTube</label>
+        <input class="field-input" type="url" id="track-url-input" placeholder="https://youtu.be/... або https://.../song.mp3">
+      </div>
+
+      <div class="field-group">
+        <label class="field-label" for="track-file-input">Або завантажити аудіофайл</label>
+        <label class="file-drop" for="track-file-input">
+          <span id="file-drop-label">♫ Обрати файл з пристрою (.mp3, .wav, .m4a, .ogg)</span>
+        </label>
+        <input type="file" id="track-file-input" accept="audio/*" hidden>
+        <p class="field-help">Файл зберігається локально у браузері (IndexedDB), щоб не зник після оновлення.</p>
+      </div>
+
+      <div class="field-row">
+        <div class="field-group">
+          <label class="field-label" for="track-time-input">Стартовий таймкод</label>
+          <input class="field-input" type="text" id="track-time-input" placeholder="0:00 або 1:23 або 83">
+          <p class="field-help">Формат <code>мм:сс</code> або секунди</p>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="track-volume-input">Гучність</label>
+          <div class="range-wrap" style="height: 40px;">
+            <input type="range" id="track-volume-input" min="0" max="100" value="55">
+            <span class="range-val" id="track-volume-val">55%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn-cherry" id="save-music-btn">Зберегти й увімкнути</button>
+        <button type="button" class="btn-cream" id="reset-music-btn">Стандартна мелодія</button>
+      </div>
+      <div class="modal-status" id="music-modal-status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <!-- Hidden audio element & YouTube iframe API container -->
+  <audio id="bg-audio" loop preload="auto" crossorigin="anonymous"></audio>
+  <div id="yt-player-host" aria-hidden="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
